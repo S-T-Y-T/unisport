@@ -10,9 +10,6 @@ export default function Footer() {
             <p className="text-muted-foreground max-w-sm mb-8">
               Universitet sportini boshqarish uchun to‘liq ekotizim. Administratorlar, sportchilar va murabbiylar uchun o‘yinni yangi bosqichga olib chiqadi.
             </p>
-            <div className="flex gap-4">
-              <Button>Get Started</Button>x
-            </div>
           </div>
           
           <div>
